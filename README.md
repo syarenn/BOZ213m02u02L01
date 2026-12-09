@@ -54,6 +54,4 @@ https://docs.python.org/3/
 
 Bu proje, Nesne Tabanlı Programlama dersi kapsamında LAB çalışması olarak geliştirilmiştir.
 
-## Lisans (License)
 
-Bu proje eğitim amacıyla hazırlanmıştır. Henüz bir lisans belirtilmemiştir.
